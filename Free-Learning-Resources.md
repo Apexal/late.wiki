@@ -1,4 +1,8 @@
 ### GRAB THIS FREE STUFF: https://education.github.com/pack
+***
+> Ask your team members about learning new skills they may know! You can directly ask me (Frank) on any general web development or very specific web development questions as I've been working with all the below technologies for 4+ years now!
+***
+
 
 # Git/GitHub
 
