@@ -11,4 +11,5 @@
 - [Github Desktop](https://desktop.github.com/)
 
 ## Learning Front-End Development
-- [FreeCodeCamp](https://www.freecodecamp.org/)
+- [FreeCodeCamp](https://www.freecodecamp.org/) **strongly recommended**
+- [Codecademy](https://www.codecademy.com/catalog/language/html-css)
