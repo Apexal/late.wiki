@@ -9,6 +9,12 @@
 `Web dev, HTML/CSS, CSS Frameworks, JS, and English`
 
 ---
+
+### Kiki Sanusi '20 (CS) - *4 credits*
+2 Years Programming Experience:
+`HTML/CSS`
+
+---
 [INSERT YOUR BIO HERE IN ABOVE FORMAT]
 
 ---
