@@ -8,12 +8,13 @@
 5 Years Programming Experience:
 `Web dev, HTML/CSS, CSS Frameworks, JS, and English`
 
----
-
-### Kiki Sanusi '20 (CS) - *4 credits*
+### Seungwon (Jackie) Kim '22 (CS) - *0 credit*
 2 Years Programming Experience:
-`HTML/CSS`
+`Javascript`
 
+### Abigail Medina '20 (CS) - *4 credit*
+3 years Programming Experience:
+`Web Dev, HTML/CSS/Sass, JS, TS, Scala, node, react` 
 ---
 [INSERT YOUR BIO HERE IN ABOVE FORMAT]
 
