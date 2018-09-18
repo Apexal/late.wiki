@@ -8,9 +8,13 @@
 5 Years Programming Experience:
 `Web dev, HTML/CSS, CSS Frameworks, JS, and English`
 
+---
+
 ### Seungwon (Jackie) Kim '22 (CS) - *0 credit*
 2 Years Programming Experience:
 `Javascript`
+
+---
 
 ### Abigail Medina '20 (CS) - *4 credit*
 3 years Programming Experience:
