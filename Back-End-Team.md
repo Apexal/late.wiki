@@ -14,7 +14,7 @@
 
 ---
 
-### Shweta Burgula '22 (CS) - *2 credits*
+### Shweta Burgula '22 (BME) - *2 credits*
 2 Years Programming Experience: `Python, R, C++`
 
 ---
