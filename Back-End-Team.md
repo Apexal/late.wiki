@@ -14,6 +14,11 @@
 
 ---
 
+### Shweta Burgula '22 (CS) - *2 credits*
+2 Years Programming Experience: `Python, R, C++`
+
+---
+
 # Resources
 - https://developers.google.com/calendar/extended-properties
 - https://learn.freecodecamp.org/
