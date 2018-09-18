@@ -15,4 +15,5 @@
 ---
 
 # Resources
+- https://developers.google.com/calendar/extended-properties
 - *Add any useful back end resources you have found (e.g. articles, tutorials, documentation, guides, etc.*
