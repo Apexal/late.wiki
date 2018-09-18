@@ -4,7 +4,8 @@
 
 ---
 
-[INSERT YOUR BIO HERE IN ABOVE FORMAT]
+### Seth laurenceau '22 (CS) - *2 credits*
+5 Years Programming Experience: `Java, C++, Python, JavaScript, HTML/CSS`
 
 ---
 
