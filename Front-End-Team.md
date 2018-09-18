@@ -7,6 +7,11 @@
 
 ---
 
+### Zach Love '21 (CS) - *3 credits*
+5 Years Programming Experience:
+`Web dev, HTML/CSS, CSS Frameworks, JS, and English`
+
+---
 [INSERT YOUR BIO HERE IN ABOVE FORMAT]
 
 ---
