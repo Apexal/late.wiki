@@ -15,6 +15,7 @@
 ### Abigail Medina '20 (CS) - *4 credit*
 3 years Programming Experience:
 `Web Dev, HTML/CSS/Sass, JS, TS, Scala, node, react` 
+
 ---
 [INSERT YOUR BIO HERE IN ABOVE FORMAT]
 
