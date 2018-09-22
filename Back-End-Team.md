@@ -24,6 +24,11 @@
 
 ---
 
+### Christie Nero '21 (CS) - *3 credits*
+4 Years Programming Experience: `Java, JavaScript, C, Python, C++`
+
+---
+
 # Resources
 - https://developers.google.com/calendar/extended-properties
 - https://learn.freecodecamp.org/
