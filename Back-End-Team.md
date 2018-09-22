@@ -19,6 +19,11 @@
 
 ---
 
+### Tyler Machado '21 (CS/Math) - *0 credits*
+3 Years Programming Experience: `Java, C++, C`
+
+---
+
 # Resources
 - https://developers.google.com/calendar/extended-properties
 - https://learn.freecodecamp.org/
