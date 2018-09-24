@@ -27,5 +27,10 @@ Ziyi Wang '21 (CS) - *4 credit*
 C++, C#, Python, Java
 ---
 
+### Kikiola Sanusi '20 (CS) - *4 credit*
+2 years Programming Experience:
+`HTML/CSS` 
+
+---
 # Resources
 - *Add any useful front end resources you have found (e.g. articles, tutorials, documentation, guides, etc.*
