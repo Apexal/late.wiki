@@ -9,7 +9,7 @@
 
 ---
 
-### Joey Cengel '22 (CS) - *0 credits*
+### Joey Cengel '22 (CS) - *3 credits*
 4 Years Programming Experience: `Java, Python, Swift, Android, C++`
 
 ---
