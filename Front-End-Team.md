@@ -21,10 +21,12 @@
 `Web Dev, HTML/CSS/Sass, JS, TS, Scala, node, react` 
 
 ---
-Ziyi Wang '21 (CS) - *4 credit*
+
+### Ziyi Wang '21 (CS) - *4 credit*
 3 years Programming Experience:
 `Web Dev, HTML/JS, 
-C++, C#, Python, Java
+C++, C#, Python, Java`
+
 ---
 
 ### Kikiola Sanusi '20 (CS) - *4 credit*
