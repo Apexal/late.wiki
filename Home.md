@@ -1,8 +1,8 @@
 Welcome to the wiki for **LATE**! This mainly contains information for team members.
 
-## The Team
+# The Team
 
-### Back-End
+## Back-End
 ### Frank Matranga '22 (CS) - *4 credits*
 7 Years Programming Experience:
 `Web dev, Javascript, Node, Node frameworks, HTML/CSS, JS Frameworks, MongoDB, Firebase, SQL`
