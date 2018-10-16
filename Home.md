@@ -1,5 +1,9 @@
 Welcome to the wiki for **LATE**! This mainly contains information for team members.
 
+## [Learning Resources](https://github.com/Apexal/late/wiki/Free-Learning-Resources)
+## [Important Documentation](https://github.com/Apexal/late/wiki/Important-Documentation)
+
+
 # The Team
 
 ## Back-End
