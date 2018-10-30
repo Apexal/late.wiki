@@ -6,8 +6,8 @@ LATE will have additional complexities to this task, including allocation with p
 
 ### Description of Problem
 
-As stated earlier 1d bin-packing is an NP-hard problem, meaning that there are no known algorithms to produce the optimal solution ( the minimum number of containers used) in polynomial time, so the best way to get an optimal solution is to just just everything until the densest packing is stumbled upon. 
-This brute force algorithm has an exponential time complexity and is no where near feasible for an app expecting anything more than a development level of requests.
+As stated earlier 1D bin-packing is an NP-hard problem, meaning that there are no known algorithms to produce the optimal solution ( the minimum number of containers used) in polynomial time, so the best way to get an optimal solution is to just just everything until the densest packing is stumbled upon. 
+This brute force algorithm has an exponential time complexity and isn't anywhere near feasible for an app expecting anything more than a development level of requests.
 
 # Chosen Solution
 
