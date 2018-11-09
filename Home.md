@@ -55,12 +55,6 @@ Welcome to the wiki for **LATE**! This mainly contains information for team memb
 
 ---
 
-### Seungwon (Jackie) Kim '22 (CS) - *0 credit*
-2 Years Programming Experience:
-`Javascript`
-
----
-
 ### Abigail Medina '20 (CS) - *4 credit*
 3 years Programming Experience:
 `Web Dev, HTML/CSS/Sass, JS, TS, Scala, node, react` 
