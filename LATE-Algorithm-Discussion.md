@@ -18,7 +18,8 @@ FFD runs in O(nlogn) time where n is the number of elements to be allocated, the
 ### Additions for LATE
 
 Regarding the specifics of LATE's application of 1D bin-packing the changes will be fairly simple.
-To handle the influences of an assignments priority the sorting algorithm used for blocks of time(elements) will sort based on priority then size.
+To handle the influences of an assignments priority the sorting algorithm used for blocks of time(elements) will sort based on priority then size of a particular block. The size of a block is simply the difference between the start and end times and the priority of a block is equal to the given priority of that block's assignment divided by the percentage  of the time originally allocated left to the deadline. Said more succinctly: 
+total Priority = assignment priority / percent of time left
 
 To handles due dates there will either be: 
 a constraint in our implementation of FFD that guarantees that assignments are not allocated past their due date
