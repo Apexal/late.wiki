@@ -13,13 +13,8 @@ Welcome to the wiki for **LATE**! This mainly contains information for team memb
 
 ---
 
-### Seth laurenceau '22 (CS) - *2 credits*
+### Seth Laurenceau '22 (CS) - *2 credits*
 4 Years Programming Experience: `Java, C++, Python, JavaScript, HTML/CSS`
-
----
-
-### Shweta Burgula '22 (BME) - *2 credits*
-2 Years Programming Experience: `Python, R, C++`
 
 ---
 
