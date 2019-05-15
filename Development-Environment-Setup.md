@@ -30,6 +30,8 @@ All of **LATE**, the server on the backend and the frontend uses NodeJS, the Jav
 ## 2. Code Editor
 **LATE** development is smoothest and easiest with [Visual Studio Code (VSCode)](https://code.visualstudio.com/) and some handy plugins. [Atom](https://atom.io/) also works well but I have found it to be slightly slower and support the technologies **LATE** uses a little worse.
 
+**[VSCode Post-Install Setup](https://github.com/Apexal/late/wiki/VSCode-Setup)**
+
 ***
 
 ## 3. `.env` File
