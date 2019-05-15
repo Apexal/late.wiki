@@ -1,4 +1,3 @@
-# Development Environment Setup
 Here I will go through the recommended programs, tools, etc. to develop **LATE**. These are based on what I (Frank) use after experimenting with different methods and editors and consulting recommended practices for our stack.
 
 
