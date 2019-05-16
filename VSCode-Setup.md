@@ -1,7 +1,7 @@
 # VSCode Setup
 
 
-## 0. Extensions
+## a. Extensions
 Navigate to the **Extensions** (Ctrl+Shift+X) panel on the sidebar. Next to the names of the packages below the `package-id`s are given. Search for the extensions by name or and ensure its the right package ID before installing.
 
 ![VSCode screenshot](https://snag.gy/d9oOnl.jpg)
@@ -16,7 +16,7 @@ Navigate to the **Extensions** (Ctrl+Shift+X) panel on the sidebar. Next to the 
 
 ***
 
-## 1. Workspace Settings
+## b. Workspace Settings
 In `settings.json` (Ctrl + ,) make sure the following properties are set as such in **Workspace Settings**:
 ```json
 	...
@@ -40,3 +40,11 @@ In `settings.json` (Ctrl + ,) make sure the following properties are set as such
     "vetur.format.defaultFormatter.html": "js-beautify-html"
 	...
 ```
+
+## c. Integrated Terminal
+VSCode comes with an integrated terminal (Ctrl + \`) that makes running the commands to run LATE super easy!
+You can also manage multiple terminals and split them. Use this to run `$ npm run frontend` on one side and `$ npm run backend` on the other!
+
+![VSCode](https://snag.gy/u7gwOo.jpg)
+
+[Check out how to configure the terminals if on WSL](https://code.visualstudio.com/docs/editor/integrated-terminal#_configuration)
