@@ -1,6 +1,3 @@
-# VSCode Setup
-
-
 ## a. Extensions
 Navigate to the **Extensions** (Ctrl+Shift+X) panel on the sidebar. Next to the names of the packages below the `package-id`s are given. Search for the extensions by name or and ensure its the right package ID before installing.
 
