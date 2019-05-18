@@ -1,8 +1,8 @@
 > **You must go through every step of this process in order to work on developing LATE.**
 
 ## [0. Operating System]()
-## [1. NodeJS Installation]()
-## [2. Code Editor]()
+## [1. NodeJS Installation](https://github.com/Apexal/late/wiki/NodeJS-Setup)
+## [2. Code Editor](https://github.com/Apexal/late/wiki/Code-Editor-Setup)
 ## [3. Clone Repository]()
 ## [4. .env File]()
 ## [5. Running LATE in Development Mode]()
