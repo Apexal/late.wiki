@@ -1,3 +1,6 @@
+**[Learning Resources](https://github.com/Apexal/late/wiki/Free-Learning-Resources)**
+***
+
 **[Developer Guide](https://github.com/Apexal/late/wiki/Getting-Started-with-Development)**
 
 0. [Operating System](https://github.com/Apexal/late/wiki/Operating-System-Setup)
