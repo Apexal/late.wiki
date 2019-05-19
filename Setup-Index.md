@@ -7,3 +7,4 @@
 ## [4. .env File]()
 ## [5. Running LATE in Development Mode]()
 ## [6. Browser Setup]()
+## [7. Terminology](https://github.com/Apexal/late/wiki/Terminology)
