@@ -1,3 +1,4 @@
+**[LATE Stack Documentation](https://github.com/Apexal/late/wiki/Important-Documentation)**
 **[Learning Resources](https://github.com/Apexal/late/wiki/Free-Learning-Resources)**
 ***
 
