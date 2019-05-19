@@ -2,7 +2,7 @@
 **[Learning Resources](https://github.com/Apexal/late/wiki/Free-Learning-Resources)**
 ***
 
-**[Developer Guide](https://github.com/Apexal/late/wiki/Getting-Started-with-Development)**
+**Developer Guide**
 
 0. [Operating System](https://github.com/Apexal/late/wiki/Operating-System-Setup)
 1. [NodeJS Installation](https://github.com/Apexal/late/wiki/NodeJS-Setup)
