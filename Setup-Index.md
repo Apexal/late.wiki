@@ -1,6 +1,6 @@
 > **You must go through every step of this process in order to work on developing LATE.**
 
-## [0. Operating System]()
+## [0. Operating System](https://github.com/Apexal/late/wiki/Operating-System-Setup)
 ## [1. NodeJS Installation](https://github.com/Apexal/late/wiki/NodeJS-Setup)
 ## [2. Code Editor](https://github.com/Apexal/late/wiki/Code-Editor-Setup)
 ## [3. Clone Repository]()
