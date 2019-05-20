@@ -4,6 +4,6 @@
 
 ***
 
-Welcome to the wiki for **LATE!** This mainly contains information for team members.
+<h2 align="center">Welcome to the wiki for LATE! This mainly contains information for team members.</h2>
 
-Refer to the Sidebar on the right for developer resources.
+<p align="center">Use the sidebar on the right to navigate.</p>
