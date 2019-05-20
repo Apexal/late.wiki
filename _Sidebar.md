@@ -2,9 +2,9 @@
 **[Learning Resources](https://github.com/Apexal/late/wiki/Free-Learning-Resources)**
 ***
 [Backend](https://github.com/Apexal/late/wiki/Backend-Explanation) | 
-[Frontend]()
+[Frontend]() | [Terminology](https://github.com/Apexal/late/wiki/Terminology)
 
-**Developer Guide**
+**Developer Setup Guide**
 
 0. [Operating System](https://github.com/Apexal/late/wiki/Operating-System-Setup)
 1. [NodeJS Installation](https://github.com/Apexal/late/wiki/NodeJS-Setup)
@@ -13,4 +13,3 @@
 4. [.env File](https://github.com/Apexal/late/wiki/.env-File)
 5. [Running LATE in Development Mode]()
 6. [Browser Setup]()
-7. [Terminology](https://github.com/Apexal/late/wiki/Terminology)
