@@ -12,4 +12,4 @@
 3. [Repository Setup](https://github.com/Apexal/late/wiki/Repository-Setup)
 4. [.env File](https://github.com/Apexal/late/wiki/.env-File)
 5. [Running LATE in Development Mode]()
-6. [Browser Setup]()
+6. [Browser Setup](https://github.com/Apexal/late/wiki/Browser-Setup)
