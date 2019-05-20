@@ -1,4 +1,10 @@
-Welcome to the wiki for **LATE**! This mainly contains information for team members.
+<p align="center">
+<img title="SIS Man approves this message" width="250" src="https://raw.githubusercontent.com/Apexal/late/dev/public/sisman.svg">
+</p>
+
+***
+
+Welcome to the wiki for **LATE!** This mainly contains information for team members.
 
 ## [Learning Resources](https://github.com/Apexal/late/wiki/Free-Learning-Resources)
 ## [Important Documentation](https://github.com/Apexal/late/wiki/Important-Documentation)
