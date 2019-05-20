@@ -1,4 +1,4 @@
-# a. Start Servers
+## a. Start Servers
 
 Using the VSCode integrated terminal, split the terminal and run the frontend hot-reloading server and API server:
 - `$ npm run frontend`
@@ -12,7 +12,7 @@ In development mode, LATE will allow you to login as any user by providing the R
 
 ### Development mode data is totally separate from the production server's data. So mess with it as you please!
 
-# b. Make Changes
+## b. Make Changes
 
 If you make a change to a Vue component or any frontend file while the **frontend server** is running, it will **automatically recompile and update** the page in your browser either silently or refresh the page (if you change any complex stuff).
 
