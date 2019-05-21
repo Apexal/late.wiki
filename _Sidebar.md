@@ -6,6 +6,8 @@
 
 **Developer Setup Guide**
 
+**[Video by Zach](https://www.youtube.com/watch?v=tuVYauSZFko&feature=youtu.be)**
+
 0. [Operating System](https://github.com/Apexal/late/wiki/Operating-System-Setup)
 1. [NodeJS Installation](https://github.com/Apexal/late/wiki/NodeJS-Setup)
 2. [Code Editor](https://github.com/Apexal/late/wiki/Code-Editor-Setup)
