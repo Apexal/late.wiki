@@ -4,4 +4,4 @@
 
 You can use it to inspect the page in terms of the Vue components that it comprises. You can see the hierarchy of components, view and modify component data, view component props, and computed properties.
 
-*[add screenshots here]*
+![Vue Extension at work!](https://i.imgur.com/kWTHBmD.png)
