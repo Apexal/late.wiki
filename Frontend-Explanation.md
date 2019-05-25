@@ -1,4 +1,4 @@
-## b. Structure
+## a. Structure
 The frontend of LATE is a VueJS server, displayed in a single page application (SPA), that grabs data from the LATE API and displays it in a modular view. Since it is a single page application, pages are split up into separate template vue files and displayed as needed without needing to reload the page. 
 
 The frontend server interprets and mashes together the HTML, SASS (CSS), and Webpack JavaScript from each of the template files and serves it up to the user as a single HMTL page. Very elegant!
