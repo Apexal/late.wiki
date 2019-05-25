@@ -4,6 +4,8 @@ Open two separate terminals and run the frontend hot-reloading server and API se
 - `$ npm run frontend`
 - `$ npm run backend`
 
+![An example of your terminal after running both commands](https://i.imgur.com/IJ87xxq.png)
+
 The backend should go up in a few seconds and tell you what url and port to access it on. It should be something like `localhost:3000`. **Do not use this url.**
 
 The frontend will take a lot longer as it is compiling all of the Vue components and linting them. Once it finishes the terminal will be green and will provide the url (usually `localhost:8080`) to visit the website. **THIS IS THE URL YOU USE!** Navigate to the given url in Chrome/Firefox.
