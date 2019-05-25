@@ -10,6 +10,8 @@ The backend should go up in a few seconds and tell you what url and port to acce
 
 The frontend will take a lot longer as it is compiling all of the Vue components and linting them. Once it finishes the terminal will be green and will provide the url (usually `localhost:8080`) to visit the website. **THIS IS THE URL YOU USE!** Navigate to the given url in Chrome/Firefox.
 
+![An example of the output once compilation is complete](https://i.imgur.com/D3xaMRK.png)
+
 In development mode, LATE will allow you to login as any user by providing the RPI username (RCS ID) of the student. You can use your own, make one up, or use Frank's `matraf` since there is already a lot of data in my test account.
 
 ### Development mode data is totally separate from the production server's data. So mess with it as you please!
