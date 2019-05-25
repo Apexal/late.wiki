@@ -2,6 +2,7 @@ All of LATE, the server on the backend and the frontend uses NodeJS, the JavaScr
 
 ## Option 1: Official Installation (Windows/macOS)
 [Official NodeJS website](https://nodejs.org/en/download/) Recommended for Windows since it has an installer
+
 Note: LATE will not work correctly with the "recommended" version. Click on the "Current" tab to get the most up-to-date version of NodeJS.
 
 
