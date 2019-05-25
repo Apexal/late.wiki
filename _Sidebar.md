@@ -2,7 +2,7 @@
 **[Learning Resources](https://github.com/Apexal/late/wiki/Free-Learning-Resources)**
 ***
 [Backend](https://github.com/Apexal/late/wiki/Backend-Explanation) | 
-[Frontend]() | [Terminology](https://github.com/Apexal/late/wiki/Terminology)
+[Frontend](https://github.com/Apexal/late/wiki/Frontend-Explanation) | [Terminology](https://github.com/Apexal/late/wiki/Terminology)
 
 **Developer Setup Guide**
 
