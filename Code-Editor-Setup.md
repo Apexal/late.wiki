@@ -21,10 +21,9 @@ Navigate to the **Extensions** (Ctrl+Shift+X) panel on the sidebar. Next to the 
 ***
 
 ## c. Workspace Settings
-VSCode can automatically format our JS and HTML if we set the following properties in the settings. We will use the **Workspace Settings** instead of **User Settings** so that these rules only apply to LATE and don't interfere with other projects you code in VSCode.
+VSCode should automatically format our JS and .vue files since the repository has a vscode settings file included in it.
 
-
-In `settings.json` (Ctrl + ,) make sure the following properties are set as such in **Workspace Settings**:
+The `settings.json` (Ctrl + ,) shoud look similar to the following:
 ```json
 	...
     "editor.tabSize": 2,
