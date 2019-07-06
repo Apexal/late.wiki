@@ -3,8 +3,8 @@
 - **[Vuex](https://vuex.vuejs.org/)**
 - **[Vue Router](https://router.vuejs.org/)**
 - **[SASS](http://sass-lang.com/documentation/file.SASS_REFERENCE.html)**
-- **[Buefy](https://buefy.org/documentation/)**
 - **[Bulma](https://bulma.io/)**
+- **[Buefy](https://buefy.org/documentation/)**
 
 ### Back End
 - **[Node](https://nodejs.org/en/)**
