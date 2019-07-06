@@ -1,4 +1,4 @@
-We recommend using Visual Studio Code as your editor, as it's the easiest to get up and running and provides all the tools you'll probably ever need for development. However, if you prefer another IDE or already have one set up, feel free to skip this step.
+Please use Visual Studio Code as your editor, as it's the easiest to get up and running and provides all the tools you'll probably ever need for development. Plus, there are config files in the repo specifically for VSCode to set it up ideally for working on LATE. If you have a *really* good reason to use another IDE, you can but I promise it will be much more difficult than using VSCode for LATE.
 
 ## a. Installation
 **Visual Studio Code (VSCode)** can be installed from the [official site](https://code.visualstudio.com/).
