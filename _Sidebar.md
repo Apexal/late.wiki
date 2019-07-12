@@ -15,3 +15,9 @@
 4. [.env File](https://github.com/Apexal/late/wiki/.env-File)
 5. [Running LATE](https://github.com/Apexal/late/wiki/Running-LATE)
 6. [Browser Setup](https://github.com/Apexal/late/wiki/Browser-Setup)
+
+---
+
+
+**How LATE Works**
+- [What is a `Student`?](https://github.com/Apexal/late/wiki/What-is-a-Student)
