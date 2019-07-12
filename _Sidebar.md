@@ -20,4 +20,5 @@
 
 
 **How LATE Works**
-- [What is a `Student`?](https://github.com/Apexal/late/wiki/What-is-a-Student)
+- [Students](https://github.com/Apexal/late/wiki/What-is-a-Student)
+- [Assessments](https://github.com/Apexal/late/wiki/What-is-an-Assignment-and-Exam%3F)
