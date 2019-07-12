@@ -22,3 +22,4 @@
 **How LATE Works**
 - [Students](https://github.com/Apexal/late/wiki/What-is-a-Student%3F)
 - [Assessments](https://github.com/Apexal/late/wiki/What-is-an-Assignment-and-Exam%3F)
+- [Blocks](https://github.com/Apexal/late/wiki/What-is-a-Block%3F)
