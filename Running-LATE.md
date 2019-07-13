@@ -20,4 +20,4 @@ In development mode, LATE will allow you to login as any user by providing the R
 
 If you make a change to a Vue component or any frontend file while the **frontend server** (`:8080`) is running, it will **automatically recompile and update** the page in your browser either silently or refresh the page (if you change any complex stuff). A lot handier than waiting for `npm run build` all the time!
 
-If you make a change on the **backend server**, you must **kill and restart** it for changes to take effect. However, in some cases, you'll need to use the backend server for your development such as working on the Progressive Web App features.
+If you make a change on the **backend server**, it will **automatically restart**. You should then refresh the page to reconnect to the server.
