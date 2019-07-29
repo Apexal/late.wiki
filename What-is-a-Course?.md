@@ -20,3 +20,6 @@ Users must first import their courses from SIS before they are able to customize
 Because of Arch, courses don't necessarily span the entire semester they are in so therefore each course stores its start and end date.
 
 When logged into LATE and browsing it, all of the courses for the current school term (assuming the logged in user is not on break) are stored in the memory and immediately accessible.
+
+**Custom Courses**
+*Coming soon...*
