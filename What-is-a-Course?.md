@@ -15,6 +15,6 @@ Here are some important fields they have:
 - a list of their periods
 	- each period has a day, a start and end time, a type, and a location
 
-Users must first import their courses from SIS before they are able to customize them. They can change titles, section ids, the course color, periods, as well as add useful links. Every assessment is associated with a specific course through its CRN. If an assessment is linked to a course that for some reason no longer exists in the database, a filler "Removed Course" document is used.
+Users must first import their courses from SIS before they are able to customize them. They can change titles, the course color, periods, as well as add useful links. Every assessment is associated with a specific course through its CRN. If an assessment is linked to a course that for some reason no longer exists in the database, a filler "Removed Course" document is used.
 
 Because of Arch, courses don't necessarily span the entire semester they are in so therefore each course stores its start and end date.
