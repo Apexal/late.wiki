@@ -8,6 +8,7 @@ The `Student` model can be found in [`/server/api/students/students.model.js`](h
 - the school semesters they are on campus
 - their setup statuses for each setup step
 - integrations they've given us like their phone number, Discord account tokens, and Google tokens
+- **Notice that we do NOT store sensitive data like RINs or SIS passwords.**
 
 Thanks to Mongoose. the `Student` model also has its own methods that make it very easy to get data associated with a specific student. For example, if we have a given student document `student1` we can get their courses with `student1.getCoursesForTerm(termCode)` or maybe their upcoming assignments with `student1.getUserAssignments({ start: new Date() });`
 
