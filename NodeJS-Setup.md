@@ -1,6 +1,6 @@
 All of LATE, the server on the backend and the frontend uses NodeJS, the JavaScript runtime environment that runs JS outside of the browser. When you install Node, npm (the package manager used in LATE) will also be automatically installed.
 
-## Option 1: Official Installation (Windows/macOS)
+## Option 1: Official Installation (Plain Windows/macOS)
 [Official NodeJS website](https://nodejs.org/en/download/) Recommended for Windows since it has an installer
 
 ![Download website](https://i.imgur.com/5XQXoXn.png)
