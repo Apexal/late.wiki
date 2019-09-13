@@ -3,6 +3,8 @@ Please use Visual Studio Code as your editor, as it's the easiest to get up and 
 ## a. Installation
 **Visual Studio Code (VSCode)** can be installed from the [official site](https://code.visualstudio.com/).
 
+## If you are using WSL then follow [these instructions](https://code.visualstudio.com/docs/remote/wsl) to setup VSCode to work with this. You will want to install all the below extensions on WSL and not local.
+
 ## b. Extensions
 In order for VSCode to work well with the types of files LATE uses, we need to install a few extensions. There are also some recommended ones that just make the coding experience easier as well. VSC will also recommend you to install these extensions if you haven't already.
 
@@ -51,5 +53,3 @@ The `settings.json` (Ctrl + ,) shoud look similar to the following:
 VSCode comes with an integrated terminal (Ctrl + \`) that makes running commands without leaving the editor super easy! You can also manage multiple terminals and split them. Use this to run `$ npm run frontend` on one side and `$ npm run backend` on the other!
 
 ![VSCode](https://snag.gy/u7gwOo.jpg)
-
-[Check out how to configure the terminals if on WSL](https://code.visualstudio.com/docs/editor/integrated-terminal#_configuration)
