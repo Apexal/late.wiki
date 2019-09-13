@@ -4,9 +4,7 @@
 [Backend](https://github.com/Apexal/late/wiki/Backend-Explanation) | 
 [Frontend](https://github.com/Apexal/late/wiki/Frontend-Explanation) | [Terminology](https://github.com/Apexal/late/wiki/Terminology)
 
-**Developer Setup Guide**
-
-**[Windows setup guide](https://www.youtube.com/watch?v=tuVYauSZFko&feature=youtu.be)**
+**[Developer Setup Guide](https://github.com/Apexal/late/wiki/Developer-Setup-Guide)**
 
 0. [Operating System](https://github.com/Apexal/late/wiki/Operating-System-Setup)
 1. [NodeJS Installation](https://github.com/Apexal/late/wiki/NodeJS-Setup)
@@ -15,6 +13,9 @@
 4. [.env File](https://github.com/Apexal/late/wiki/.env-File)
 5. [Running LATE](https://github.com/Apexal/late/wiki/Running-LATE)
 6. [Browser Setup](https://github.com/Apexal/late/wiki/Browser-Setup)
+
+
+*[Windows setup guide video](https://www.youtube.com/watch?v=tuVYauSZFko&feature=youtu.be)*
 
 ---
 
