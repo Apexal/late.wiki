@@ -11,7 +11,7 @@ The frontend files can be found in the `/src` folder and is organized into subfo
 - [`/src`](https://github.com/Apexal/late/tree/dev/src)
 	- [`/assets`](https://github.com/Apexal/late/tree/dev/src/assets)
 		- [`/style.scss`](https://github.com/Apexal/late/tree/dev/src/assets/style.scss) Defines the global website styling. Any styles defined in the module files will overwrite these.
-		- [`/image`] Images used in LATE.
+		- [`/img`](https://github.com/Apexal/late/tree/dev/src/assets/img) Images used in LATE.
 	- [`/mixins`](https://github.com/Apexal/late/tree/dev/src/mixins)
 		- [`/mixin.js`] Computed properties, methods, etc. that all Vue components share
 	- [`/store`](https://github.com/Apexal/late/tree/dev/src/store) 
@@ -20,9 +20,8 @@ The frontend files can be found in the `/src` folder and is organized into subfo
 		- [`/index.js`](https://github.com/Apexal/late/tree/dev/src/mixins/index.js) Initializes Vuex and all state modules
 	- [`/views`](https://github.com/Apexal/late/tree/dev/src/views)
 		- [`/page name`] Main Vue components for each of the individual pages
-		- [`/components`](https://github.com/Apexal/late/tree/dev/src/views/components)
-			- [`/page name`] Modular Vue files used by each page
-			- [`/component.vue`] Modular Vue files used globally
+			- `/components` Vue components for the page
+		- [`/components`](https://github.com/Apexal/late/tree/dev/src/views/components) General page components (Header, Footer, etc.)
 		- [`/component.vue`] Vue modules used globally
 	- [`/api.js`](https://github.com/Apexal/late/blob/dev/src/api.js) Sets up frontend access to the backend server API.
 	- [`/App.vue`](https://github.com/Apexal/late/blob/dev/src/App.vue) The Vue component that holds the entire application
