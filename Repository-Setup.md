@@ -1,3 +1,5 @@
+**tl;dr** - `git clone https://github.com/Apexal/late.git; cd late/; git checkout dev; git pull origin dev; npm install`
+
 ## a. Clone Repository
 
 If you are unfamiliar with Git, check this out: 
