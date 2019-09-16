@@ -1,5 +1,5 @@
 **[LATE Stack Documentation](https://github.com/Apexal/late/wiki/Important-Documentation)** | 
-**[Learning Resources](https://github.com/Apexal/late/wiki/Free-Learning-Resources)** | **[Flowchart](https://github.com/Apexal/late/wiki/LATE-Component-Flowchart)**
+**[Learning Resources](https://github.com/Apexal/late/wiki/Free-Learning-Resources)** | **[Flowchart](https://github.com/Apexal/late/wiki/LATE-Component-Flowchart)** | **[How Git Works](https://github.com/Apexal/late/wiki/How-Git-Works)**
 ***
 [Backend](https://github.com/Apexal/late/wiki/Backend-Explanation) | 
 [Frontend](https://github.com/Apexal/late/wiki/Frontend-Explanation) | [Terminology](https://github.com/Apexal/late/wiki/Terminology)
