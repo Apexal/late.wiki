@@ -14,6 +14,7 @@
 5. [Running LATE](https://github.com/Apexal/late/wiki/Running-LATE)
 6. [Browser Setup](https://github.com/Apexal/late/wiki/Browser-Setup)
 
+**[Development Summary](https://github.com/Apexal/late/wiki/Development-Setup-Review)**
 
 *[Windows setup guide video](https://www.youtube.com/watch?v=tuVYauSZFko&feature=youtu.be)*
 
