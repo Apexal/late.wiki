@@ -1,3 +1,5 @@
+> Prereqs: You have setup your operating system.
+---
 All of LATE, the server on the backend and the frontend uses NodeJS, the JavaScript runtime environment that runs JS outside of the browser. When you install Node, npm (the package manager used in LATE) will also be automatically installed.
 
 # You must install Node v12, NOT 11 or 10.
@@ -18,3 +20,5 @@ For more info you can check out the [nvm repo](https://github.com/nvm-sh/nvm)
 Note: LATE will not work correctly with the "recommended" version. Click on the "Current" tab to get the most up-to-date version of NodeJS.
 
 
+---
+> Postreqs: You have installed Node v12.
