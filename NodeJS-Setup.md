@@ -21,4 +21,4 @@ Note: LATE will not work correctly with the "recommended" version. Click on the 
 
 
 ---
-> Postreqs: You have installed Node v12.
+> Post condition: You have installed Node v12.
