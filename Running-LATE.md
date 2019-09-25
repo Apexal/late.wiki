@@ -1,6 +1,6 @@
 ## a. Start Servers
 
-Open two separate terminals and run the frontend hot-reloading server and API server, one in each:
+Open two separate terminals in VSCode and run the frontend hot-reloading server and API server, one in each:
 - `$ npm run frontend`
 - `$ npm run backend`
 
