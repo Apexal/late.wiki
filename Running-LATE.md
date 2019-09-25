@@ -1,3 +1,12 @@
+**tl;dr**
+1. Open two terminals in VSCode
+2. Run `npm run frontend` in one and `npm run backend` in the other
+3. Wait till done
+4. Go to `http://localhost:8080` in your browser
+
+
+---
+
 ## a. Start Servers
 
 Open two separate terminals in VSCode and run the frontend hot-reloading server and API server, one in each:
