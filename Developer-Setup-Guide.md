@@ -4,7 +4,9 @@ So you wanna start working on LATE? Here are the steps you'll need to take to ge
 
 Firstly, you'll need some prior knowledge about **Git** and **Javascript** as everything else stems from that! If you are on the RCOS team then these topics will be taught to you and you will be given resources on them.
 
-### Automatic Setup
+If you want to understand the process of setting your computer up, go through the steps on the sidebar starting with step 0. If you just want to get setup ASAP, see below.
+
+### Quickstart Script
 If on Windows, install Ubuntu 18.04 with WSL [here](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
 
 Run this in a terminal in Linux or MacOS or in bash on WSL:
