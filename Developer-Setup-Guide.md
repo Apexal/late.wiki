@@ -7,7 +7,10 @@ Firstly, you'll need some prior knowledge about **Git** and **Javascript** as ev
 If you want to understand the process of setting your computer up, go through the steps on the sidebar starting with step 0. If you just want to get setup ASAP, see below.
 
 ### Quickstart Script
-If on Windows, install Ubuntu 18.04 with WSL [here](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
+If on Windows, install Ubuntu 18.04 (WSL) from PowerShell:
+1. `Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux`
+2. `Invoke-WebRequest -Uri https://aka.ms/wsl-ubuntu-1804 -OutFile Ubuntu.appx -UseBasicParsing`
+3. `Add-AppxPackage .\Ubuntu.appx`
 
 Run this in a terminal in Linux or MacOS or in bash on WSL:
 ```
