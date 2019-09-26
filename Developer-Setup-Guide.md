@@ -2,10 +2,6 @@
 
 So you wanna start working on LATE? Here are the steps you'll need to take to get started. These can also be found on the sidebar to the right.
 
-Firstly, you'll need some prior knowledge about **Git** and **Javascript** as everything else stems from that! If you are on the RCOS team then these topics will be taught to you and you will be given resources on them.
-
-If you want to understand the process of setting your computer up, go through the steps on the sidebar starting with step 0. If you just want to get setup ASAP, see below.
-
 ### Quickstart Script
 <details>
 <summary><b>If on Windows</b></summary>
