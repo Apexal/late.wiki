@@ -57,3 +57,15 @@ Here are some important ones:
 - `$ git pull origin master` Pulls in all the changes from a remote repo, again usually GitHub, to get any changes you or others have made to the code
 - `$ git checkout feature-comments` Switches to the specified branch locally. This changes the files in your folder to match what the branch holds. Now any changes and commits made will be on that branch. You can switch back to the default `master` branch the same way.
 - `$ git checkout -b feature-login` Creates and switches to a *new* branch (due to the -b option) and works the same as above.
+
+## Conclusion
+
+In summary, these are the steps you take when working on a simple git project on GitHub/GitLab/BitBucket/etc.:
+1. Create or clone repo to your computer
+2. Edit/create/delete files in the repo
+3. `add` the files that you've modified
+4. `commit` the changes with a message
+5. `push` the changes to GitHub
+6. Repeat 2-5!
+
+If you have *any* questions about this or git in general, please reach out to me at [matraf@rpi.edu](mailto:matraf@rpi.edu) or Discord @Frank‽#0001
