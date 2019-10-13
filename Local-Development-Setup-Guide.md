@@ -1,6 +1,4 @@
-# Welcome, new developer!
-
-So you wanna start working on LATE? Here are the steps you'll need to take to get started with the late repo on your computer.
+> This guide will setup late and its dependencies on your computer as well as the required software you need for development.
 
 **Jump To:** [Video](#-video-guide) | [Step 1](#-step-1-quickstart-script) | [Step 2](#-step-2-visual-studio-code-editor) | [Step 3](#-step-3-vue-devtools-browser-extension)
 
