@@ -6,7 +6,7 @@
 
 **Learn LATE**
 
-0. FreeCodeCamp *[coming soon]*
+0. [FreeCodeCamp ](https://github.com/Apexal/late/wiki/Learning-on-FreeCodeCamp)
 1. [Git](https://github.com/Apexal/late/wiki/How-Git-Works)
 2. HTML *[coming soon]*
 3. CSS *[coming soon]*
