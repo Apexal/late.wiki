@@ -15,7 +15,7 @@
 5. Node *[coming soon]*
 6. MongoDB *[coming soon]*
 
-**[Developer Setup Guide](https://github.com/Apexal/late/wiki/Developer-Setup-Guide)**
+**[Local Development Setup Guide](https://github.com/Apexal/late/wiki/Local-Development-Setup-Guide)**
 
 0. [Operating System](https://github.com/Apexal/late/wiki/Operating-System-Setup)
 1. [NodeJS Installation](https://github.com/Apexal/late/wiki/NodeJS-Setup)
