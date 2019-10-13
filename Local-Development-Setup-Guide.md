@@ -67,6 +67,9 @@ Whenever you are working in the `late/` folder, make sure you have opened it up 
 <img src="https://snipboard.io/7Mn6zL.jpg">
 </details>
 
+To run LATE, open two terminals in VSCode like so and run `npm run frontend` in one of them and `npm run backend` in the other:
+![running LATE](https://snipboard.io/yhxrb6.jpg)
+
 ---
 
 ### 💻 Step 4: Vue Devtools Browser Extension
