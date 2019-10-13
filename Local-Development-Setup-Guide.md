@@ -1,6 +1,6 @@
 > This guide will setup late and its dependencies on your computer as well as the required software you need for development.
 
-**Jump To:** [Video](#-video-guide) | [Step 1](#-step-1-quickstart-script) | [Step 2](#-step-2-visual-studio-code-editor) | [Step 3](#-step-3-vue-devtools-browser-extension)
+**Jump To:** [Video](#-video-guide) | [Step 1](#-step-1-quickstart-script) | [Step 2](#-step-2-env-file) | [Step 3](#-step-3-visual-studio-code-editor) | [Step 4](#-step-4-vue-devtools-browser-extension)
 
 ---
 
@@ -45,7 +45,15 @@ TODO: terminal recording
 
 ---
 
-### 👩‍💻 Step 2: Visual Studio Code Editor
+### 🤐 Step 2: .env File
+At this point you have the files for LATE on your computer but in order to actually run it you need all of our secrets and passwords
+that allows us to connect to the database, use Google APIs, etc. These are stored in a file named `.env` in the root folder of `late/`. **THIS MUST BE NAMED `.env` and NOT `env` OR ANYTHING ELSE OR THE INFO CAN BE LEAKED**
+
+Frank will send you this file when joining the team. If this does not happen, message him and ask for it.
+
+---
+
+### 👩‍💻 Step 3: Visual Studio Code Editor
 Install **Visual Studio Code Editor** [here](https://code.visualstudio.com/download) and install the following extensions:
 - ESLint [`dbaeumer.vscode-eslint`](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 - Vetur [`octref.vetur`](https://marketplace.visualstudio.com/items?itemName=octref.vetur)
@@ -55,7 +63,7 @@ TODO: image
 
 ---
 
-### 💻 Step 3: Vue Devtools Browser Extension
+### 💻 Step 4: Vue Devtools Browser Extension
 [Chrome Download](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd) | [Firefox Download](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
 
 TODO: image
