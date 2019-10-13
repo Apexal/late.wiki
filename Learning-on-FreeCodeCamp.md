@@ -1,14 +1,14 @@
-### FreeCodeCamp can be a bit tedious and slow at times as it covers a lot but it will get you ready to code for LATE and develop websites of your own!
+## [FreeCodeCamp](https://learn.freecodecamp.org/) can be a bit tedious and slow at times as it covers a lot but it will get you ready to code for LATE and develop websites of your own!
 
-Start by going to [learn.freecodecamp.com](url). The following is an outline in order of relative importance according to our Lord and Savior, Frank Matranga, of the most vital sections to visit on this website. 
+### Here are the sections that cover technologies used in LATE. Go through all of them unless otherwise noted.
 
 **Responsive Web Design Certification**
 
 - Basic HTML and HTML5
 - Basic CSS
 - Responsive Web Design Principle
-- CSS Flexbox
-- CSS Grid
+- CSS Flexbox *[extra but useful]*
+- CSS Grid *[extra but useful]*
 
 **Javascript Algorithms And Data Structures**
 - Basic Javascript
@@ -16,13 +16,11 @@ Start by going to [learn.freecodecamp.com](url). The following is an outline in 
 - Debugging
 - Functional Programming
 
----
 
 **Front End Libraries**
 
 - SASS
 
----
 
 **Apis And Microservices**
    
