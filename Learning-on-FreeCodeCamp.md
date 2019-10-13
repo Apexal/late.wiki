@@ -1,6 +1,6 @@
-## [FreeCodeCamp](https://learn.freecodecamp.org/) can be a bit tedious and slow at times as it covers a lot but it will get you ready to code for LATE and develop websites of your own!
+> [FreeCodeCamp](https://learn.freecodecamp.org/) can be a bit tedious and slow at times as it covers a lot but it will get you ready to code for LATE and develop websites of your own!
 
-### Here are the sections that cover technologies used in LATE. Go through all of them unless otherwise noted.
+### Here are the sections on [FreeCodeCamp](https://learn.freecodecamp.org/) that cover technologies used in LATE. Go through all of them unless otherwise noted.
 
 **Responsive Web Design Certification**
 
