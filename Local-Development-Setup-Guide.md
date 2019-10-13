@@ -59,7 +59,13 @@ Install **Visual Studio Code Editor** [here](https://code.visualstudio.com/downl
 - Vetur [`octref.vetur`](https://marketplace.visualstudio.com/items?itemName=octref.vetur)
 - Live Share [`ms-vsliveshare.vsliveshare`](https://marketplace.visualstudio.com/items?itemName=ms-vsliveshare.vsliveshare)
 
-TODO: image
+<details><summary><b>If on Windows (WSL)</b></summary>
+VSCode will prompt you to install the WSL extension. **INSTALL IT**
+<img src="https://snipboard.io/6qsVbO.jpg">
+
+Whenever you are working in the `late/` folder, make sure you have opened it up in WSL:
+<img src="https://snipboard.io/7Mn6zL.jpg">
+</details>
 
 ---
 
