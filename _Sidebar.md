@@ -1,8 +1,19 @@
 **[LATE Stack Documentation](https://github.com/Apexal/late/wiki/Important-Documentation)** | 
-**[Learning Resources](https://github.com/Apexal/late/wiki/Free-Learning-Resources)** | **[Flowchart](https://github.com/Apexal/late/wiki/LATE-Component-Flowchart)** | **[How Git Works](https://github.com/Apexal/late/wiki/How-Git-Works)**
+**[Learning Resources](https://github.com/Apexal/late/wiki/Free-Learning-Resources)** | **[Flowchart](https://github.com/Apexal/late/wiki/LATE-Component-Flowchart)**
 ***
 [Backend](https://github.com/Apexal/late/wiki/Backend-Explanation) | 
 [Frontend](https://github.com/Apexal/late/wiki/Frontend-Explanation) | [Terminology](https://github.com/Apexal/late/wiki/Terminology)
+
+**Learn LATE**
+
+0. FreeCodeCamp *[coming soon]*
+1. [Git](https://github.com/Apexal/late/wiki/How-Git-Works)
+2. HTML *[coming soon]*
+3. CSS *[coming soon]*
+4. JS *[coming soon]*
+5. VueJS *[coming soon]*
+5. Node *[coming soon]*
+6. MongoDB *[coming soon]*
 
 **[Developer Setup Guide](https://github.com/Apexal/late/wiki/Developer-Setup-Guide)**
 
