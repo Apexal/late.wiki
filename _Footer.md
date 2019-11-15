@@ -1,1 +1,1 @@
-> Remember, team, the scope of what we are working on. Our goal is to make our own lives and that of our peers easier.
+*Remember, team, the scope of what we are working on. Our goal is to make our own lives and that of our peers easier.*
