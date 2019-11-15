@@ -4,6 +4,8 @@
 [Backend](https://github.com/Apexal/late/wiki/Backend-Explanation) | 
 [Frontend](https://github.com/Apexal/late/wiki/Frontend-Explanation) | [Terminology](https://github.com/Apexal/late/wiki/Terminology)
 
+[Contact Project Lead](https://github.com/Apexal/late/wiki/Contact-Project-Lead)
+
 **Learn LATE**
 
 0. [FreeCodeCamp ](https://github.com/Apexal/late/wiki/Learning-on-FreeCodeCamp)
