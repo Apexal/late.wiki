@@ -10,12 +10,13 @@
 
 0. [FreeCodeCamp ](https://github.com/Apexal/late/wiki/Learning-on-FreeCodeCamp)
 1. [Git](https://github.com/Apexal/late/wiki/How-Git-Works)
-2. HTML *[coming soon]*
-3. CSS *[coming soon]*
-4. JS *[coming soon]*
-5. VueJS *[coming soon]*
-5. Node *[coming soon]*
-6. MongoDB *[coming soon]*
+2. Web Basics *[coming soon]*
+3. HTML *[coming soon]*
+4. CSS *[coming soon]*
+5. JS *[coming soon]*
+6. VueJS *[coming soon]*
+7. Node *[coming soon]*
+8. MongoDB *[coming soon]*
 
 **[Local Setup Guide](https://github.com/Apexal/late/wiki/Local-Development-Setup-Guide)**
 
