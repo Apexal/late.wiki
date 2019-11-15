@@ -5,6 +5,8 @@
 - **[SASS](http://sass-lang.com/documentation/file.SASS_REFERENCE.html)** - A superset of CSS that makes styling easier.
 - **[Bulma](https://bulma.io/)** - The CSS/SASS framework that gives us elements and components which we customize for LATE.
 - **[Buefy](https://buefy.org/documentation/)** - A Vue framework that gives us pre-made Bulma Vue components like `<b-button>`
+- **[MomentJS](https://momentjs.com/docs/)** - A JS framework that makes creating, querying, and displaying dates and times easy.
+
 
 ### Back End
 - **[Node](https://nodejs.org/en/)**
