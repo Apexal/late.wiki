@@ -10,7 +10,7 @@
 
 0. [FreeCodeCamp ](https://github.com/Apexal/late/wiki/Learning-on-FreeCodeCamp)
 1. [Git](https://github.com/Apexal/late/wiki/How-Git-Works)
-2. [Web Basics](https://github.com/Apexal/late/wiki/How-Git-Works)
+2. [Web Basics](https://github.com/Apexal/late/wiki/Web-Basics)
 3. HTML *[coming soon]*
 4. CSS *[coming soon]*
 5. JS *[coming soon]*
