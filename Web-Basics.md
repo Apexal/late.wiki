@@ -10,9 +10,9 @@ This is similar to how clients and servers on the web work. Servers are programs
 Your **browser** is the client. When you type in the URL of a website, the browser makes a request for the specified webpage on the website and displays the reply, commonly known as the response. If there are images on the webpage, when the page loads the browser will recognize them and make requests for the images one-by-one. This is why you might see a webpage load, and *then* see images appear. Once the content of a page is loaded, the browser sends requests for all the other types of resources the page needs: images, videos, audio, CSS (we'll get to that), and Javascript code.
 
 Let's look at this page itself as an example. We can use Google Chrome's Developer Tools to see exactly what requests the browser makes and we can inspect the replies. Open the Dev Tools with F12 or Ctrl-Shift-I. Switch to the **Network** tab. Refresh this page. You will see something like this:
-![https://i.snipboard.io/BA6OMJ.jpg](Network requests)
+![Network requests](https://snipboard.io/BA6OMJ.jpg)
 
-![https://i.snipboard.io/MDwUrQ.jpg](Google 404 page)
+![Google 404 Page](https://snipboard.io/MDwUrQ.jpg)
 
 Sources:
 - https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/How_the_Web_works
