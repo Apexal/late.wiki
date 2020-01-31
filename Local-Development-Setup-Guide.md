@@ -67,7 +67,11 @@ Whenever you are working in the `late/` folder, make sure you have opened it up 
 <img src="https://snipboard.io/7Mn6zL.jpg">
 </details>
 
-To run LATE, open two terminals in VSCode like so and run `npm run frontend` in one of them and `npm run backend` in the other:
+#### Running LATE
+
+To run LATE, open two terminals in VSCode like so and run:
+- `source .env` and then `npm run backend` in one terminal
+- `npm run frontend` in the other
 ![running LATE](https://snipboard.io/yhxrb6.jpg)
 
 ---
@@ -76,7 +80,3 @@ To run LATE, open two terminals in VSCode like so and run `npm run frontend` in 
 [Chrome Download](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd) | [Firefox Download](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
 
 TODO: image
-
-### Step 5: Running LATE
-
-In VSCode, open two terminals and in one of them run `source .env` and then `npm run backend` and in the other terminal run `npm run frontend`
