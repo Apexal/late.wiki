@@ -70,7 +70,7 @@ Whenever you are working in the `late/` folder, make sure you have opened it up 
 #### Running LATE
 
 To run LATE, open two terminals in VSCode like so and run:
-- `source .env` and then `npm run backend` in one terminal
+- `npm run backend` in one terminal
 - `npm run frontend` in the other
 ![running LATE](https://snipboard.io/yhxrb6.jpg)
 
