@@ -4,11 +4,6 @@
 
 ---
 
-## 📺 Video Guide
-*[coming soon]*
-
----
-
 ### 🧰 Step 1: Quickstart Script 
 <details>
 <summary><b>If on Windows</b></summary>
@@ -78,5 +73,3 @@ To run LATE, open two terminals in VSCode like so and run:
 
 ### 💻 Step 4: Vue Devtools Browser Extension
 [Chrome Download](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd) | [Firefox Download](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-
-TODO: image
